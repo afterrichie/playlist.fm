@@ -1,0 +1,568 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>afterrichie.fm</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Manrope,sans-serif;
+}
+
+body{
+
+background:#0f1117;
+color:white;
+
+}
+
+nav{
+
+display:flex;
+justify-content:space-between;
+align-items:center;
+
+padding:30px 10%;
+
+position:sticky;
+top:0;
+
+backdrop-filter:blur(20px);
+
+background:rgba(20,20,20,.5);
+
+}
+
+.logo{
+
+font-size:30px;
+font-weight:800;
+
+}
+
+.logo span{
+
+color:#7da8ff;
+
+}
+
+nav ul{
+
+display:flex;
+gap:35px;
+list-style:none;
+
+}
+
+nav a{
+
+text-decoration:none;
+color:white;
+
+opacity:.7;
+
+transition:.3s;
+
+}
+
+nav a:hover{
+
+opacity:1;
+
+}
+
+.hero{
+
+padding:120px 10%;
+display:flex;
+flex-direction:column;
+
+gap:20px;
+
+}
+
+.hero h1{
+
+font-size:65px;
+
+}
+
+.hero p{
+
+opacity:.8;
+
+max-width:600px;
+
+line-height:1.8;
+
+}
+
+button{
+
+background:#7da8ff;
+border:none;
+
+padding:15px 28px;
+
+border-radius:15px;
+
+color:white;
+
+font-weight:700;
+
+cursor:pointer;
+
+transition:.3s;
+
+}
+
+button:hover{
+
+transform:translateY(-3px);
+
+}
+
+.search{
+
+padding:40px 10%;
+
+}
+
+.search input{
+
+width:100%;
+
+padding:20px;
+
+border:none;
+
+border-radius:20px;
+
+background:#191d27;
+
+color:white;
+
+font-size:18px;
+
+}
+
+.section{
+
+padding:70px 10%;
+
+}
+
+.title{
+
+font-size:32px;
+
+margin-bottom:30px;
+
+}
+
+.grid{
+
+display:grid;
+
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+
+gap:25px;
+
+}
+
+.card{
+
+background:#171b25;
+
+padding:25px;
+
+border-radius:25px;
+
+transition:.35s;
+
+cursor:pointer;
+
+}
+
+.card:hover{
+
+transform:translateY(-8px);
+
+background:#212736;
+
+}
+
+.emoji{
+
+font-size:40px;
+
+margin-bottom:15px;
+
+}
+
+.daily{
+
+display:grid;
+
+grid-template-columns:350px 1fr;
+
+gap:50px;
+
+align-items:center;
+
+}
+
+.cover{
+
+height:350px;
+
+background:linear-gradient(135deg,#4d5fff,#111);
+
+border-radius:25px;
+
+display:flex;
+
+justify-content:center;
+
+align-items:center;
+
+font-size:90px;
+
+}
+
+.daily h2{
+
+font-size:40px;
+
+margin-bottom:10px;
+
+}
+
+.daily h3{
+
+color:#7da8ff;
+
+margin-bottom:25px;
+
+}
+
+.note{
+
+background:#191d27;
+
+padding:35px;
+
+border-radius:25px;
+
+line-height:1.8;
+
+font-style:italic;
+
+}
+
+footer{
+
+padding:80px;
+
+text-align:center;
+
+opacity:.5;
+
+}
+
+@media(max-width:900px){
+
+.daily{
+
+grid-template-columns:1fr;
+
+}
+
+.hero h1{
+
+font-size:45px;
+
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<nav>
+
+<div class="logo">
+
+after<span>richie</span>.fm
+
+</div>
+
+<ul>
+
+<li><a href="">Discover</a></li>
+<li><a href="">Genres</a></li>
+<li><a href="">Daily Pick</a></li>
+<li><a href="">About</a></li>
+
+</ul>
+
+</nav>
+
+<section class="hero">
+
+<h1>Every song has a reason.</h1>
+
+<p>
+
+Sometimes you don't need someone to understand you.
+
+Sometimes you just need the right song.
+
+</p>
+
+<button>
+
+Start Listening →
+
+</button>
+
+</section>
+
+<div class="search">
+
+<input placeholder="Search song, artist, album or mood...">
+
+</div>
+
+<section class="section">
+
+<h2 class="title">
+
+How are you feeling today?
+
+</h2>
+
+<div class="grid">
+
+<div class="card">
+
+<div class="emoji">🌙</div>
+
+<h3>Can't Sleep</h3>
+
+<p>Dream pop & midnight songs.</p>
+
+</div>
+
+<div class="card">
+
+<div class="emoji">🚗</div>
+
+<h3>Night Drive</h3>
+
+<p>For empty roads.</p>
+
+</div>
+
+<div class="card">
+
+<div class="emoji">💔</div>
+
+<h3>Heartbroken</h3>
+
+<p>Don't text them.</p>
+
+</div>
+
+<div class="card">
+
+<div class="emoji">☕</div>
+
+<h3>Coffee Shop</h3>
+
+<p>Calm and cozy.</p>
+
+</div>
+
+<div class="card">
+
+<div class="emoji">🌊</div>
+
+<h3>Beach Day</h3>
+
+<p>Warm sunsets.</p>
+
+</div>
+
+<div class="card">
+
+<div class="emoji">⚡</div>
+
+<h3>Metal</h3>
+
+<p>Destroy your ears.</p>
+
+</div>
+
+</div>
+
+</section>
+
+<section class="section">
+
+<h2 class="title">
+
+Today's Pick
+
+</h2>
+
+<div class="daily">
+
+<div class="cover">
+
+🎵
+
+</div>
+
+<div>
+
+<h2>
+
+Space Song
+
+</h2>
+
+<h3>
+
+Beach House
+
+</h3>
+
+<p>
+
+Some days don't need fixing.
+
+They just need this song.
+
+</p>
+
+<br>
+
+<button>
+
+Open Spotify
+
+</button>
+
+</div>
+
+</div>
+
+</section>
+
+<section class="section">
+
+<h2 class="title">
+
+Richie's Notes
+
+</h2>
+
+<div class="note">
+
+<b>505 — Arctic Monkeys</b>
+
+<br><br>
+
+This isn't a sad song.
+
+It's the moment when you realize you'll still go back,
+
+even after everything.
+
+</div>
+
+</section>
+
+<section class="section">
+
+<h2 class="title">
+
+Discover
+
+</h2>
+
+<div class="grid">
+
+<div class="card">
+
+<h3>Late Night</h3>
+
+<p>142 Songs</p>
+
+</div>
+
+<div class="card">
+
+<h3>Dream Pop</h3>
+
+<p>61 Songs</p>
+
+</div>
+
+<div class="card">
+
+<h3>German Metal</h3>
+
+<p>29 Songs</p>
+
+</div>
+
+<div class="card">
+
+<h3>Amapiano</h3>
+
+<p>51 Songs</p>
+
+</div>
+
+<div class="card">
+
+<h3>Indie Rock</h3>
+
+<p>88 Songs</p>
+
+</div>
+
+<div class="card">
+
+<h3>Japanese City Pop</h3>
+
+<p>47 Songs</p>
+
+</div>
+
+</div>
+
+</section>
+
+<footer>
+
+afterrichie.fm
+
+<br><br>
+
+Made with ❤️ by Richie
+
+</footer>
